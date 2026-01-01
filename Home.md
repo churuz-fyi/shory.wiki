@@ -1,0 +1,1 @@
+shory is a simple framework for small self-hosted story-posting sites with a blog-like structure. This isn't a packaged application and requires technical knowledge to use but hopefully the information in this wiki will help you get started.
